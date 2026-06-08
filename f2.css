@@ -1,0 +1,64 @@
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: rgb(101, 97, 97);;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.parent{
+    height: 400px;
+    width: 500px;
+    background:gray;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    color: aliceblue;
+    backdrop-filter: blur(10px);
+
+ }
+ .one{
+      border-bottom: 2px solid #999;
+      
+ }
+ span{
+    margin: 70px ;
+ }
+ #bt{
+    color: aliceblue;
+    margin: 10px;
+    background-color: gray;
+    border-color:#999;
+ }
+ input{
+    
+    color: aliceblue;
+    border:none;
+    outline: none;
+    background: transparent;
+    padding: 5px;
+    margin: 15px;
+     
+ }
+ input::placeholder {
+  color: #999;
+  font-weight: 600;
+}
+ #btn{
+    width: 320px;
+    padding: 10px;
+    background-color: purple;
+    border-radius: 20px;
+    color: white;
+    margin-left: 20px;
+ }
+.in{
+    width: 300px;
+}
+h1{
+    text-align: center;
+}

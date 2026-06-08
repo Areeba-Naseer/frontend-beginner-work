@@ -1,0 +1,57 @@
+html,body{
+    height: 100%;
+    width: 100%;
+}
+H1{
+    text-align: center;
+    color: #536476;
+}
+.parent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.for{
+    height: 500px;
+    width: 500px;
+    border: 1pc solid whitesmoke;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ /* margin: 50px; */
+}
+.user{
+ 
+    margin-top: 0%;
+}
+ img{
+    height: 200px;
+    width: 200px;
+ }
+ .in{
+    margin:4px;
+    width: 300px;
+    padding: 3px;
+      background-color: #536476;
+     border-radius: 10px;
+     color: white;
+ }
+ input::placeholder{
+    color: white;
+ }
+ 
+ button{
+
+    margin-top: 10px;
+    margin: 40px;
+    padding: 10px;
+    width: 150px;
+    background-color: #536476;
+    color: white;
+    border-radius: 10px;
+  }
+ .check{
+    margin-top: 20px;
+    margin-bottom: 0;
+ }

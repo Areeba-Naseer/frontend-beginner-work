@@ -1,0 +1,94 @@
+html body{
+height: 100vh;
+width: 100vw;
+}
+body{
+   padding: 0%;
+   margin: 0%;
+}
+ .parent{
+    position: relative;
+     height: 10vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ background-color: black;
+color: aliceblue;
+  }
+  #one{
+    width:150px;
+    height:100px;
+    /* height: 150px; */
+    background:#ff7a00;
+    border-bottom-right-radius:90px;
+    /* border-radius: 50%; */
+    border-top-right-radius:0;
+    border-top-left-radius:0;
+    border-bottom-left-radius:0; 
+    text-align: center;
+    padding: 5px;
+    /* padding: 20px; */
+  }
+ #two  ul{
+    display: flex;
+    list-style-type: none;
+   gap: 70px;
+   
+  }
+  a{
+    text-decoration: none;
+   text-decoration-style: none;
+   color:aliceblue;
+   }
+   #three{
+      margin: 1px;
+   }
+ 
+   .container{
+      box-sizing: border-box;
+      height: 90vh;
+      background-image: url(f1.png);
+      background-position: none;
+      background-position: center;
+      background-size: cover;
+   }
+   .child{
+       text-align: center;
+       padding-top: 4%;
+       color: aliceblue;
+       font-size: larger;
+       font-weight: 900px;
+      line-height: 20px;      
+   }
+   #search{
+      border: none;
+      outline: none;
+      background: transparent;
+      /* border-bottom: 2px solid; */
+      color: azure;
+    }
+  a:hover{
+   background-color:#ff7a00;
+   padding: 9px;
+   border-radius: 4px;
+   color: black;
+   }
+   #one:hover{
+      color: black;
+   }
+   #search:hover{
+      border-bottom: 2px solid#ff7a00;
+      
+   }
+   @media (max-width:600px) {
+      #three{
+        margin: 0%;
+      }
+      #search{
+         display: none;
+      }
+   }
+ 
+   
+ 
